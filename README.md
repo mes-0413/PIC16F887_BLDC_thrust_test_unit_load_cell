@@ -13,6 +13,7 @@ Kocaeli Üniversitesi Mekatronik Mühendisliği **MKT-308 Mikrodenetleyiciler** 
 | Dosya | Açıklama |
 | :--- | :--- |
 | `pic16f887_thrust_stand_lcd.c` | PIC16F887 ana yazılımı (CCS C) |
+| `esc_kiss_sim.c` | Proteus benzetimi için sanal KISS ESC telemetri üreteci (`PIC16F628A`) |
 | `log_thrust_to_excel.py` | Canlı seri port (`115200 8N1`) → CSV ve 4 grafikli Excel raporu |
 | `motor_sys_identification.m` | MATLAB `PWM → RPM` transfer fonksiyonu ve `c_T · RPM²` fit kodu |
 | `BREADBOARD_BAGLANTI_TABLOSU.md` | Gerçek donanım pin-pin bağlantı tablosu |
