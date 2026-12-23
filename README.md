@@ -18,7 +18,7 @@ Kocaeli Üniversitesi Mekatronik Mühendisliği **MKT-308 Mikrodenetleyiciler** 
 | `motor_sys_identification.m` | MATLAB `PWM → RPM` transfer fonksiyonu ve `c_T · RPM²` fit kodu |
 | `BREADBOARD_BAGLANTI_TABLOSU.md` | Gerçek donanım pin-pin bağlantı tablosu |
 | `OLCUM_TABLOLARI.md` | Derleyici, osiloskop, kalibrasyon, filtre ve güç ölçümleri |
-| `CHANGELOG.md` | Sürüm geçmişi (`v2.0.0` → `v2.2.0`) |
+| `CHANGELOG.md` | Sürüm geçmişi (`v1.0.0` → `v1.2.0`) |
 | `thrust_test_run1.csv` / `MKT308_Thrust_Test_Run1.xlsx` | Örnek gerçek donanım test çıktıları |
 
 ## Hızlı Kullanım

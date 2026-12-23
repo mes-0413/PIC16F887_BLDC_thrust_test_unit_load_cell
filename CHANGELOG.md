@@ -2,7 +2,7 @@
 
 Bu dosyada **KOU MKT-308 PIC16F887 BLDC İtki Test Düzeneği** projesinin sürüm geçmişi yer alır.
 
-## [v2.2.0] — 2026-12-24
+## [v1.2.0] — 2026-12-24
 ### Düzeltmeler (`pic16f887_thrust_stand_lcd.c`)
 - **`RESET` sahte `FAULT,E-01` hatası düzeltildi:** `cli_execute(line, now_ms)` artık `get_ms()` yerine ana döngünün `now_ms` değerini kullanır; `ST_IDLE` ve `ST_RUN` timeout kontrollerine `unsigned int32` taşma (underflow) koruması (`now_ms >= last_hx_ms`, `now_ms >= last_kiss_ms`) eklendi.
 - **`SLEEP` uyandırma koruması eklendi:** `RB4` (`START`) ile uykudan uyanırken tuş bırakılana kadar beklenip `btn_events` ve debounce sayaçları sıfırlanır; uyanır uyanmaz yanlışlıkla `ST_RUN` başlatılması önlendi.
@@ -16,7 +16,7 @@ Bu dosyada **KOU MKT-308 PIC16F887 BLDC İtki Test Düzeneği** projesinin sür�
 
 ---
 
-## [v2.1.0] — 2026-12-23
+## [v1.1.0] — 2026-12-23
 ### Donanım Doğrulama (İlk Gerçek Breadboard Kurulumu)
 - `PIC16F887` (`K150` programlama, `HS`, `WDT=ON`, `PWRT=ON`, `MCLR=ON`, `BOR=ON`, `LVP=OFF`) gerçek breadboard üzerinde çalıştırıldı.
 - `MM74HC125N` 2:1 UART RX çoklayıcı (`BSS138` olmadan) `115200 baud`'da hem PC CLI hem `Aocoda RC 70A` KISS telemetrisinde doğrulandı.
@@ -26,7 +26,7 @@ Bu dosyada **KOU MKT-308 PIC16F887 BLDC İtki Test Düzeneği** projesinin sür�
 
 ---
 
-## [v2.0.0] — 2026-12-16
+## [v1.0.0] — 2026-12-16
 ### İlk Çalışan Benzetim Sürümü (Proteus 8.16)
 - `PIC16F887` bloklamasız 4-bit HD44780 LCD sürücüsü (`PORTD`, 1 byte/ms), 4 kesme (`TIMER2`, `CCP1`, `RDA`, `RB`), EEPROM (`0xA5` magic + `CRC-8`), WDT ve `SLEEP` mimarisi oluşturuldu.
 - `esc_kiss_sim.c` (`PIC16F628A`) sanal KISS ESC simülatörü ve `MKT308_BLDC_Thrust_Stand.pdsprj` şeması doğrulandı.
